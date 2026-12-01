@@ -25,7 +25,6 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
 
   <p>
-    <a href="#warning">Uyarı</a> •
     <a href="#about">Hakkında</a> •
     <a href="#features">Özellikler</a> •
     <a href="#tech">Teknolojiler</a> •
@@ -37,10 +36,6 @@
   <br />
   <br />
 </div>
-
-## <a id="warning"></a> ⚠️ Uyarı
-
-Bu proje daha önce **Aether FiveM** adıyla yayınlanıyordu. Ne işe yaradığını daha iyi anlatması için adı **FiveM Query** olarak değiştirildi. Bu değişiklikle birlikte Aether logosu kaldırıldı, yeni logo giriş ekranında ve favicon olarak kullanılmaya başlandı, gezinme çubuğundaki logo da kaldırıldı. Galerideki ekran görüntüleri hâlâ eski adı ve logoyu gösteriyor.
 
 ## <a id="about"></a> 📋 Hakkında
 

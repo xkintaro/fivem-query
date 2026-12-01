@@ -25,7 +25,6 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
 
   <p>
-    <a href="#warning">Warning</a> •
     <a href="#about">About</a> •
     <a href="#features">Features</a> •
     <a href="#tech">Tech</a> •
@@ -37,10 +36,6 @@
   <br />
   <br />
 </div>
-
-## <a id="warning"></a> ⚠️ Warning
-
-This project was previously published as **Aether FiveM**. It has been renamed to **FiveM Query** to better describe what it does. As part of this change, the Aether logo was removed, the new logo is now used on the home screen and as the favicon, and the logo was removed from the navigation bar. The screenshots in the gallery still show the old name and logo.
 
 ## <a id="about"></a> 📋 About
 
