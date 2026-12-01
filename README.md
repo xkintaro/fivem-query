@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="frontend/public/mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -59,7 +59,16 @@ Click a player to see all of their identifiers, such as Steam, Discord, Rockstar
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`React` · `Vite` · `Tailwind CSS` · `Node.js` · `Express`
+### Frontend
+
+- `React`: player list interface
+- `Vite`: development server and build
+- `Tailwind CSS`: styling
+
+### Backend
+
+- `Node.js`: server runtime
+- `Express`: API that fetches the player list
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -107,11 +116,11 @@ Open the app at [http://localhost:5173](http://localhost:5173) and enter a FiveM
 
 ## <a id="gallery"></a> 🖼️ Gallery
 
-<img src="frontend/public/md/20260227203204299.jpg" width="100%" />
+<img src="readme-assets/gallery/01.jpg" width="100%" />
 
-<img src="frontend/public/md/20260227203204081.jpg" width="100%" />
+<img src="readme-assets/gallery/02.jpg" width="100%" />
 
-<img src="frontend/public/md/20260227203204191.jpg" width="100%" />
+<img src="readme-assets/gallery/03.jpg" width="100%" />
 
 ## <a id="license"></a> 📄 License
 
@@ -120,5 +129,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
